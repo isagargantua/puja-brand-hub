@@ -1,0 +1,67 @@
+{
+  "followers": 15770,
+  "monthlyImpressions": "500K+",
+  "engagementRate": "6.5%",
+  "recommendations": 11,
+  "totalPosts": "100+",
+  "favikonRank": 94,
+  "favikonScore": "72.1",
+  "yearsExperience": "3+",
+  "awardsCount": 4,
+
+  "posts": [
+    { "title": "Finance KPIs Every Professional Should Know", "category": "finance", "reactions": 631, "comments": 115, "badge": "Top Post" },
+    { "title": "Types of Financial Models — A Complete Guide", "category": "finance", "reactions": 418, "comments": 115, "badge": "" },
+    { "title": "MIS Reporting & Its Types — Explained Simply", "category": "tools", "reactions": 226, "comments": 44, "badge": "" },
+    { "title": "What is Form 16? Everything You Need to Know", "category": "finance", "reactions": 283, "comments": 72, "badge": "" },
+    { "title": "How to Start in FP&A — My Journey & Tips for Beginners", "category": "fpa", "reactions": 0, "comments": 0, "badge": "Trending" },
+    { "title": "Favikon #94 — Top 200 Corporate Finance Creators in India", "category": "career", "reactions": 170, "comments": 141, "badge": "" }
+  ],
+
+  "achievements": [
+    { "icon": "fa-star", "title": "Favikon #94 — Corporate Finance India", "org": "Favikon · April 2025", "desc": "Ranked #94 among Top 200 Corporate Finance creators in India. Score: 72.1/100. Also ranked #4106 on LinkedIn India overall." },
+    { "icon": "fa-graduation-cap", "title": "McKinsey Forward Program", "org": "McKinsey.org · December 2025", "desc": "Selected for the prestigious McKinsey Forward Program — leadership development by McKinsey & Company for high-potential professionals." },
+    { "icon": "fa-trophy", "title": "Pat On The Back Award", "org": "Tech Mahindra · April 2025", "desc": "Recognized for excellent work, cooperation, and contributions to deliverables. Awarded by CFO-Americas Strategic Vertical, Sivaramu Donavalli." },
+    { "icon": "fa-medal", "title": "Middle Office Achiever — Q1", "org": "Tech Mahindra · June 2023", "desc": "Awarded for outstanding performance and consistent delivery in the finance function during Q1." },
+    { "icon": "fa-people-group", "title": "Cricket Championship Winner", "org": "Tech Mahindra · April 2025", "desc": "Won the Finance Team Cricket Championship. Award received from CFO Rohit Anand — a testament to teamwork and leadership." },
+    { "icon": "fa-shield-halved", "title": "Women's Badminton Runner-Up", "org": "Tech Mahindra · April 2025", "desc": "Runner-Up at Tech Mahindra's Women's Badminton event. Award received from VP & Finance Controller Prasad Rayaprolu at FinRise 2025." }
+  ],
+
+  "certifications": [
+    { "icon": "fa-building", "name": "McKinsey Forward Program", "org": "McKinsey.org", "date": "Issued December 2025" },
+    { "icon": "fa-chart-bar", "name": "Analyzing & Visualizing Data — Microsoft Power BI", "org": "Tech Mahindra", "date": "Issued December 2024" },
+    { "icon": "fa-table", "name": "Tableau Desktop Certified Professional", "org": "Udemy", "date": "Issued May 2021" },
+    { "icon": "fa-brands fa-google", "name": "Fundamentals of Digital Marketing", "org": "Google Certified", "date": "Issued June 2021" }
+  ],
+
+  "testimonials": [
+    {
+      "initials": "SB",
+      "name": "Shikha Bachloo",
+      "role": "Chief of Staff to the President — Manufacturing Americas",
+      "text": "Puja is truly a financial wizard and her love for the subject is evident in her daily work. During our stint together in Tech Mahindra, her financial insights helped us make informed decisions that were inline with organization growth. Her calm demeanor and go-getter attitude make her truly stand out."
+    },
+    {
+      "initials": "MV",
+      "name": "Moin Vadia",
+      "role": "Strategy & Finance Leader | FP&A, P&L | 12+ Years | Managed Puja directly",
+      "text": "Puja was reporting directly to me and I saw firsthand the impact she had on our team. She combines strong financial skills with clear strategic thinking and consistently delivers top-quality work. She is a great team player, collaborative, and dependable — with a strong ability to link financial insights to broader business strategy."
+    }
+  ],
+
+  "collaborations": [
+    { "icon": "fa-brands fa-linkedin", "title": "Sponsored LinkedIn Posts", "desc": "Reach 15,000+ engaged finance professionals with authentic, educational sponsored content that drives real brand awareness." },
+    { "icon": "fa-solid fa-video", "title": "Webinar Partnerships", "desc": "Co-host or promote finance webinars, product launches, or educational events to a highly targeted professional audience." },
+    { "icon": "fa-solid fa-chalkboard-user", "title": "Finance Workshops", "desc": "Conduct corporate finance workshops, FP&A training sessions, or personal branding masterclasses for teams." },
+    { "icon": "fa-solid fa-pen-fancy", "title": "Thought Leadership Campaigns", "desc": "Long-term brand visibility through consistent, credible finance content tied to your product or platform." },
+    { "icon": "fa-solid fa-box", "title": "Product Reviews & Mentions", "desc": "Honest reviews of finance tools, EdTech platforms, SaaS products, and career resources for an engaged audience." },
+    { "icon": "fa-solid fa-user-tie", "title": "Personal Branding Consulting", "desc": "Help professionals build their LinkedIn presence, grow audience, and create finance content that converts." }
+  ],
+
+  "timeline": [
+    { "date": "2024 — Present", "role": "Assistant Manager — FP&A", "company": "Current Company · Gurugram", "desc": "Forecasting, financial reporting, expense management & month-end close. Making numbers meaningful for strategic decisions." },
+    { "date": "2022 — 2024", "role": "Management Trainee — Financial Analyst", "company": "Tech Mahindra · Gurugram", "desc": "MIS reporting, variance analysis, financial forecasting, headcount movement. Tools: Power BI, SAP BO, Advanced Excel." },
+    { "date": "2020 — 2022", "role": "MBA — Finance & Marketing", "company": "Lovely Professional University", "desc": "Management Society (SML). Aashray Army volunteer — community upliftment and social awareness initiatives." },
+    { "date": "2017 — 2020", "role": "B.Com — Accounting", "company": "Sambalpur University", "desc": "Class Representative. Foundation in accounting, financial principles, and student leadership." }
+  ]
+}

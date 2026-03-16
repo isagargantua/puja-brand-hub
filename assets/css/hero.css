@@ -1,0 +1,241 @@
+/* ==========================================================================
+   hero.css — Hero Section
+   ========================================================================== */
+
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+  padding: 100px 5% 60px;
+}
+
+/* Radial glow background effect */
+.hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse 80% 70% at 60% 40%, rgba(201, 168, 76, 0.07), transparent 65%);
+  pointer-events: none;
+}
+
+/* Two-column grid: content left, card right */
+.hero-grid {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 400px;
+  gap: 4rem;
+  align-items: center;
+  width: 100%;
+}
+
+/* ---------- Left: Content ---------- */
+
+.hero-typed {
+  font-size: 1.1rem;
+  color: var(--gold-light);
+  font-weight: 400;
+  min-height: 1.8rem;
+  margin-bottom: 1.2rem;
+}
+
+/* typed.js cursor */
+.hero-typed .typed-cursor { color: var(--gold); }
+
+.hero-tagline {
+  font-size: 1rem;
+  color: var(--muted);
+  max-width: 520px;
+  margin-bottom: 2rem;
+  line-height: 1.7;
+}
+
+.hero-btns {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 2.5rem;
+}
+
+/* Stats row below buttons */
+.hero-stats {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+}
+
+.hero-stat .num {
+  font-family: var(--font-display);
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--gold);
+  display: block;
+}
+
+.hero-stat .lbl {
+  font-size: 0.75rem;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+}
+
+/* Vertical divider between stats */
+.hero-divider {
+  width: 1px;
+  height: 40px;
+  background: var(--gold-border);
+}
+
+/* ---------- Right: Profile Card ---------- */
+
+.hero-visual { position: relative; }
+
+.hero-card {
+  background: var(--surface);
+  border: 1px solid var(--gold-border);
+  border-radius: 20px;
+  padding: 2rem;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Decorative glow corner */
+.hero-card::before {
+  content: '';
+  position: absolute;
+  top: -40px; right: -40px;
+  width: 160px; height: 160px;
+  background: radial-gradient(circle, rgba(201, 168, 76, 0.15), transparent 70%);
+  pointer-events: none;
+}
+
+/* Avatar circle with pulsing ring */
+.hero-avatar {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--gold), var(--gold-light));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-display);
+  font-size: 2rem;
+  color: #060C18;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  position: relative;
+}
+
+.hero-avatar::after {
+  content: '';
+  position: absolute;
+  inset: -3px;
+  border-radius: 50%;
+  border: 2px solid var(--gold);
+  animation: avatarRing 2.5s ease-in-out infinite;
+}
+
+@keyframes avatarRing {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50%       { opacity: 0.4; transform: scale(1.1); }
+}
+
+.hero-card h3 {
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  color: var(--white);
+  margin-bottom: 0.2rem;
+}
+
+[data-theme="light"] .hero-card h3 { color: var(--text); }
+
+.hero-card .card-subtitle {
+  font-size: 0.8rem;
+  color: var(--muted);
+  margin-bottom: 1.2rem;
+}
+
+/* Small info chips inside card */
+.card-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  background: var(--gold-dim);
+  border: 1px solid var(--gold-border);
+  border-radius: 6px;
+  padding: 0.3rem 0.7rem;
+  font-size: 0.73rem;
+  color: var(--gold);
+  margin-bottom: 0.4rem;
+}
+
+/* Favikon rank box */
+.favikon-box {
+  background: linear-gradient(135deg, rgba(201,168,76,0.2), rgba(232,201,122,0.08));
+  border: 1px solid var(--gold);
+  border-radius: 10px;
+  padding: 1rem;
+  margin-top: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.favikon-rank {
+  font-family: var(--font-display);
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: var(--gold);
+  line-height: 1;
+}
+
+.favikon-info {
+  font-size: 0.76rem;
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+.favikon-info strong {
+  color: var(--text);
+  font-size: 0.82rem;
+}
+
+/* Floating tags around the card */
+.floating-tag {
+  position: absolute;
+  background: var(--surface2);
+  border: 1px solid var(--gold-border);
+  border-radius: 8px;
+  padding: 0.4rem 0.8rem;
+  font-size: 0.74rem;
+  color: var(--gold);
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.floating-tag.top {
+  top: -14px; right: 16px;
+  animation: floatUp 3s ease-in-out infinite;
+}
+
+.floating-tag.bottom {
+  bottom: 8px; left: -18px;
+  animation: floatDown 4s ease-in-out infinite;
+}
+
+@keyframes floatUp   { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-7px); } }
+@keyframes floatDown { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(7px); } }
+
+/* --------------------------------------------------------------------------
+   Responsive
+   -------------------------------------------------------------------------- */
+@media (max-width: 900px) {
+  .hero-grid { grid-template-columns: 1fr; gap: 2.5rem; }
+  .hero-visual { display: none; }
+}
+
+@media (max-width: 600px) {
+  .hero-stats { gap: 1rem; }
+}

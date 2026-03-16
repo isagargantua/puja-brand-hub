@@ -1,0 +1,13 @@
+# netlify.toml — Admin Site
+# Separate Netlify site — protected via Access Control in Netlify Dashboard
+# admin.html is the entry point (not index.html — intentionally named differently
+# to avoid confusion with the main public site)
+
+[build]
+  publish = "."
+
+# Serve admin.html as the root page
+[[redirects]]
+  from   = "/"
+  to     = "/admin.html"
+  status = 200
